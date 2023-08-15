@@ -9,6 +9,7 @@ a.What is the IP address and TCP port number used by the client computer (source
 b.What is the IP address of gaia.cs.umass.edu? On what port number is it sending and receiving TCP segments for this connection?
  **Destination Address:142.250.195.196**
  **Destination Port:443**
+
 c.What is the sequence number of the TCP SYN segment that is used to initiate the TCP connection between the client computer and gaia.cs.umass.edu? What is it in the segment that identifies the segment as a SYN segment? 
 ![1 c](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/e757973c-a51f-4fea-bbb6-99f0401fcfae)
 *The sequence number of the TCP SYN segment is 1 since it is used to imitate the TCP connection
