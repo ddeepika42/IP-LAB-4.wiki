@@ -59,6 +59,36 @@ Throughput of this TCP Connection = Total Data Transmitted/Total Time.
 ![time1](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/664c53a5-643d-4e6c-b3be-9b99ac83e72a)
 ![time2](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/b479208e-afb5-4ac0-af55-4f232be82243)
 
+# UDP
+j.Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields.
+There are four files in the UDP header namely,
+**Source port**
+**Destination port**
+**Length**
+**checksum**
+![J](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/b01dabf1-23ed-4d30-beb4-0604ec18cf2d)
+
+k.By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields.
+
+-UDP Header Length = Source Port(2bytes)+Destination Port(2bytes)+Length Field(2bytes)+Checksumn Field(2bytes) = **8bytes**
+
+l.The value in the Length field is the length of what? Verify your claim with your captured UDP packet.
+Length:59
+![l](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/5d9e68c6-f4c7-4f9e-b8ff-074327b4b1a2)
+
+m.What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
+ Protocol number for UDP:**17**
+![m](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/a941eeac-358b-42b0-be98-017e58b36e10)
+
+n.Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets.
+
+The source port of the UDP packet sent by the host is the same as the destination port of the reply packet and conersely the destination port of the UDP packet sent by the host is the same as the source port of the reply packet.
+
+![n 1](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/bd294ecc-943c-4999-a132-ba055a7ae685)
+![n2](https://github.com/ddeepika42/IP-LAB-4/assets/59677495/d51172b3-ad97-4268-8bcb-0bf705f05af8)
+
+
+
 
 
 
